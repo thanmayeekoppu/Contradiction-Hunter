@@ -1,0 +1,10 @@
+FICTIONAL DEMO CASE — NOT A REAL INCIDENT
+
+Statement A:
+I arrived at the warehouse at 9:15 PM. I saw the security guard near the front gate.
+
+Statement B:
+I reached the warehouse at 10:40 PM. The security guard was near the front gate.
+
+Statement C:
+I was waiting outside the warehouse at around nine in the evening.
